@@ -1,0 +1,1 @@
+"""hardmcp domain models."""
